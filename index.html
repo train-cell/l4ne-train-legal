@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L4NE Train — Legal &amp; Support Center</title>
+  <meta name="description" content="Official Legal, Privacy Policy, Terms &amp; Conditions, Advertising &amp; Cookies Policy, and Support Center for L4NE Train.">
+  <style>
+    :root {
+      --bg: #f5f8fc;
+      --surface: #ffffff;
+      --surface-alt: #eef4fb;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #dbe5f0;
+      --accent: #1546a0;
+      --accent-2: #0284c7;
+      --badge-bg: #e0f2fe;
+      --badge-text: #0369a1;
+      --shadow: 0 8px 28px rgba(11, 31, 75, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081121;
+        --surface: #0f1b33;
+        --surface-alt: #162544;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #22355a;
+        --accent: #38bdf8;
+        --accent-2: #0ea5e9;
+        --badge-bg: #102a4c;
+        --badge-text: #7dd3fc;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+    }
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #0b1f4b, #1546a0 55%, #0284c7);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 3px 10px rgba(21, 70, 160, 0.3);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .lang-toggle button.active { color: #081121; }
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0b1f4b 0%, #1546a0 55%, #0284c7 100%);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 34px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      color: #e0f2fe;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 3.6vw, 2.2rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0;
+      color: rgba(240, 249, 255, 0.92);
+      max-width: 640px;
+      font-size: 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+    .card-tag {
+      display: inline-block;
+      width: fit-content;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.18rem;
+      line-height: 1.3;
+    }
+    .card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .card-cta {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .notice {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .notice strong { color: var(--text); }
+    footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 20px 20px 44px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    [data-lang] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="el"] [data-lang="el"] { display: block; }
+    html[lang="en"] span[data-lang="en"], html[lang="el"] span[data-lang="el"] { display: inline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="80 28 260 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <mask id="sb4-idx">
+                <rect x="0" y="0" width="400" height="420" fill="white"/>
+                <path d="M 172 136 L 295 157 A 10 10 0 0 1 292 177 L 169 156 A 10 10 0 0 1 172 136 Z" fill="black"/>
+                <path d="M 205 218 L 170 218 L 170 205 L 198 162 L 214 162 L 188 204 L 205 204 L 205 186 L 220 186 L 220 204 L 229 204 L 229 218 L 220 218 L 220 233 L 205 233 Z" fill="black"/>
+              </mask>
+            </defs>
+            <g fill="#FFFFFF">
+              <path d="M 126 38 C 127 35 131 35 133 37 L 174 74 L 138 68 L 126 38 Z"/>
+              <rect x="112" y="74" width="212" height="11" rx="5.5" transform="rotate(9.8 112 74)"/>
+              <path mask="url(#sb4-idx)" d="M 102 88 L 254 114 C 268 117 274 125 276 138 L 272 154 L 278 168 L 232 252 L 132 252 L 164 185 C 172 166 168 150 150 142 L 102 121 Z"/>
+              <path d="M 278 124 L 303 129 L 295 144 L 281 141 Z"/>
+              <path d="M 282 170 L 290 172 L 244 252 L 236 252 Z"/>
+              <path d="M 173 142 L 304 165 C 318 168 325 177 325 191 L 325 230" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+              <rect x="92" y="196" width="54" height="10" rx="3"/>
+              <path d="M 108 214 L 140 214 L 131 231 Z"/>
+              <rect x="116" y="259" width="132" height="9" rx="4.5"/>
+            </g>
+          </svg>
+        </span>
+        <span>L4NE Train</span>
+      </a>
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+        <button type="button" id="btn-el" onclick="setLang('el')">Ελληνικά</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div data-lang="en">
+        <span class="hero-badge">Legal &amp; Trust Center</span>
+        <h1>L4NE Train — Privacy, Legal &amp; Support</h1>
+        <p>Built local-first for competitive swimmers, runners, and hybrid athletes. Review our privacy commitments, Apple Health safeguards, terms of use, advertising transparency, and support resources.</p>
+      </div>
+      <div data-lang="el">
+        <span class="hero-badge">Νομικο Κεντρο &amp; Υποστηριξη</span>
+        <h1>L4NE Train — Απόρρητο, Όροι &amp; Υποστήριξη</h1>
+        <p>Σχεδιασμένο με αρχιτεκτονική local-first για αθλητές κολύμβησης, στίβου και αντοχής. Δες τις δεσμεύσεις απορρήτου, την προστασία δεδομένων Apple Health, τους όρους χρήσης, τη διαφάνεια διαφημίσεων και τη βοήθεια.</p>
+      </div>
+    </section>
+
+    <div class="grid">
+      <a class="card" href="privacy.html">
+        <div>
+          <span class="card-tag"><span data-lang="en">Privacy</span><span data-lang="el">Απορρητο</span></span>
+          <h2><span data-lang="en">Privacy Policy</span><span data-lang="el">Πολιτική Απορρήτου</span></h2>
+          <p>
+            <span data-lang="en">100% local on-device training database, strict Apple Health (HealthKit) non-sharing guarantees, online ad disclosures, and GDPR rights.</span>
+            <span data-lang="el">100% τοπική βάση δεδομένων στη συσκευή, αυστηρή προστασία Apple Health (HealthKit), διαφάνεια online διαφημίσεων και δικαιώματα GDPR.</span>
+          </p>
+        </div>
+        <span class="card-cta"><span data-lang="en">Read Privacy Policy →</span><span data-lang="el">Ανάγνωση Πολιτικής Απορρήτου →</span></span>
+      </a>
+
+      <a class="card" href="terms.html">
+        <div>
+          <span class="card-tag"><span data-lang="en">Terms</span><span data-lang="el">Οροι</span></span>
+          <h2><span data-lang="en">Terms &amp; Conditions</span><span data-lang="el">Όροι &amp; Προϋποθέσεις Χρήσης</span></h2>
+          <p>
+            <span data-lang="en">Usage rules, sports-science &amp; PCr race-prediction non-medical disclaimer, local backup responsibility, and intellectual property.</span>
+            <span data-lang="el">Κανόνες χρήσης, αποποίηση ιατρικής ευθύνης για αθλητική επιστήμη &amp; προβλέψεις PCr, ευθύνη τοπικών αντιγράφων και πνευματικά δικαιώματα.</span>
+          </p>
+        </div>
+        <span class="card-cta"><span data-lang="en">Read Terms &amp; Conditions →</span><span data-lang="el">Ανάγνωση Όρων Χρήσης →</span></span>
+      </a>
+
+      <a class="card" href="cookies.html">
+        <div>
+          <span class="card-tag"><span data-lang="en">Ads &amp; Consent</span><span data-lang="el">Διαφημισεις</span></span>
+          <h2><span data-lang="en">Cookies, Identifiers &amp; Advertising</span><span data-lang="el">Cookies, Αναγνωριστικά &amp; Διαφημίσεις</span></h2>
+          <p>
+            <span data-lang="en">How offline ad-free mode works versus online ads, Apple ATT, GDPR/ePrivacy consent choices, and how to change preferences anytime.</span>
+            <span data-lang="el">Πώς λειτουργεί η λειτουργία εκτός σύνδεσης χωρίς διαφημίσεις έναντι των online διαφημίσεων, Apple ATT, συγκατάθεση GDPR και αλλαγή επιλογών.</span>
+          </p>
+        </div>
+        <span class="card-cta"><span data-lang="en">Read Advertising Policy →</span><span data-lang="el">Ανάγνωση Πολιτικής Διαφημίσεων →</span></span>
+      </a>
+
+      <a class="card" href="support.html">
+        <div>
+          <span class="card-tag"><span data-lang="en">Help</span><span data-lang="el">Βοηθεια</span></span>
+          <h2><span data-lang="en">Support &amp; FAQ</span><span data-lang="el">Υποστήριξη &amp; Συχνές Ερωτήσεις</span></h2>
+          <p>
+            <span data-lang="en">Answers on Apple Health syncing, local backups (JSON/CSV), offline poolside timing, bug reports, and direct contact with the developer.</span>
+            <span data-lang="el">Απαντήσεις για συγχρονισμό Apple Health, τοπικά αντίγραφα (JSON/CSV), χρονομέτρηση offline, αναφορά σφαλμάτων και επικοινωνία.</span>
+          </p>
+        </div>
+        <span class="card-cta"><span data-lang="en">Visit Support Center →</span><span data-lang="el">Μετάβαση στην Υποστήριξη →</span></span>
+      </a>
+    </div>
+
+    <div class="notice">
+      <div data-lang="en">
+        <strong>Zero-Tracker Documentation:</strong> These legal and support pages do not load third-party analytics, tracking pixels, or advertising cookies.
+      </div>
+      <div data-lang="el">
+        <strong>Σελίδες Χωρίς Παρακολούθηση:</strong> Οι παρούσες νομικές σελίδες και σελίδες υποστήριξης δεν φορτώνουν εργαλεία ανάλυσης τρίτων, pixels παρακολούθησης ή διαφημιστικά cookies.
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 John Akrivos — L4NE Train / L4NE Performance</span>
+    <span><a href="https://l4ne.gr" target="_blank" rel="noopener">l4ne.gr</a></span>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      const normalized = (lang === 'el') ? 'el' : 'en';
+      document.documentElement.lang = normalized;
+      try { localStorage.setItem('l4ne_legal_lang', normalized); } catch (e) {}
+      document.getElementById('btn-en').classList.toggle('active', normalized === 'en');
+      document.getElementById('btn-el').classList.toggle('active', normalized === 'el');
+    }
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('lang');
+      let saved = null;
+      try { saved = localStorage.getItem('l4ne_legal_lang'); } catch (e) {}
+      const browser = (navigator.language || '').toLowerCase().startsWith('el') ? 'el' : 'en';
+      setLang(q || saved || browser);
+    })();
+  </script>
+</body>
+</html>

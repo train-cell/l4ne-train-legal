@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — L4NE Train</title>
+  <meta name="description" content="Privacy Policy for L4NE Train: local-first training database, Apple Health (HealthKit) protection, online advertising disclosures, and GDPR rights.">
+  <style>
+    :root {
+      --bg: #f5f8fc;
+      --surface: #ffffff;
+      --surface-alt: #eef4fb;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #dbe5f0;
+      --accent: #1546a0;
+      --callout-bg: #eff6ff;
+      --callout-border: #1546a0;
+      --shadow: 0 8px 28px rgba(11, 31, 75, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081121;
+        --surface: #0f1b33;
+        --surface-alt: #162544;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #22355a;
+        --accent: #38bdf8;
+        --callout-bg: #102544;
+        --callout-border: #38bdf8;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #0b1f4b, #1546a0 55%, #0284c7);
+      display: grid;
+      place-items: center;
+    }
+    nav.top-nav {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+    }
+    nav.top-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav.top-nav a.current, nav.top-nav a:hover { color: var(--accent); font-weight: 600; }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button.active { background: var(--accent); color: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .lang-toggle button.active { color: #081121; }
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 30px 20px 64px;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: clamp(22px, 4vw, 40px);
+      box-shadow: var(--shadow);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.22rem;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    .callout {
+      background: var(--callout-bg);
+      border-left: 4px solid var(--callout-border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    .callout strong { display: block; margin-bottom: 4px; }
+    footer {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 20px 20px 44px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    [data-lang] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="el"] [data-lang="el"] { display: block; }
+    html[lang="en"] span[data-lang="en"], html[lang="el"] span[data-lang="el"] { display: inline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="80 28 260 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <mask id="sb4-p">
+                <rect x="0" y="0" width="400" height="420" fill="white"/>
+                <path d="M 172 136 L 295 157 A 10 10 0 0 1 292 177 L 169 156 A 10 10 0 0 1 172 136 Z" fill="black"/>
+                <path d="M 205 218 L 170 218 L 170 205 L 198 162 L 214 162 L 188 204 L 205 204 L 205 186 L 220 186 L 220 204 L 229 204 L 229 218 L 220 218 L 220 233 L 205 233 Z" fill="black"/>
+              </mask>
+            </defs>
+            <g fill="#FFFFFF">
+              <path d="M 126 38 C 127 35 131 35 133 37 L 174 74 L 138 68 L 126 38 Z"/>
+              <rect x="112" y="74" width="212" height="11" rx="5.5" transform="rotate(9.8 112 74)"/>
+              <path mask="url(#sb4-p)" d="M 102 88 L 254 114 C 268 117 274 125 276 138 L 272 154 L 278 168 L 232 252 L 132 252 L 164 185 C 172 166 168 150 150 142 L 102 121 Z"/>
+              <path d="M 278 124 L 303 129 L 295 144 L 281 141 Z"/>
+              <path d="M 282 170 L 290 172 L 244 252 L 236 252 Z"/>
+              <path d="M 173 142 L 304 165 C 318 168 325 177 325 191 L 325 230" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+              <rect x="92" y="196" width="54" height="10" rx="3"/>
+              <path d="M 108 214 L 140 214 L 131 231 Z"/>
+              <rect x="116" y="259" width="132" height="9" rx="4.5"/>
+            </g>
+          </svg>
+        </span>
+        <span>L4NE Train</span>
+      </a>
+      <nav class="top-nav" aria-label="Legal navigation">
+        <a href="index.html"><span data-lang="en">Home</span><span data-lang="el">Αρχική</span></a>
+        <a class="current" href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="el">Απόρρητο</span></a>
+        <a href="terms.html"><span data-lang="en">Terms</span><span data-lang="el">Όροι</span></a>
+        <a href="cookies.html"><span data-lang="en">Cookies &amp; Ads</span><span data-lang="el">Διαφημίσεις</span></a>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="el">Υποστήριξη</span></a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-el" onclick="setLang('el')">ΕΛ</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective Date: April 2026 &nbsp;|&nbsp; App: <strong>L4NE Train</strong> &nbsp;|&nbsp; Developer: John Akrivos (L4NE Performance)</p>
+
+        <p><strong>L4NE Train</strong> is designed from the ground up as a <strong>100% local-first</strong> athletic training application. We believe your training splits, personal records, and physiological recovery metrics belong exclusively to you.</p>
+
+        <div class="callout">
+          <strong>Key Privacy Summary</strong>
+          Your training database stays strictly on your device in a local SQLite database. We do not operate developer cloud servers, do not require user accounts, and <strong>never</strong> upload, sell, or share your Apple Health (HealthKit) data with advertisers or any third party.
+        </div>
+
+        <h2>1. Local-First Data Storage (Zero Developer Cloud)</h2>
+        <ul>
+          <li>All training templates, logged sessions, lap splits, personal bests, race predictions, and notes are stored locally inside your device's private application sandbox.</li>
+          <li>L4NE Train requires no login, email registration, or cloud account to use.</li>
+          <li>When you choose to export a JSON backup or CSV spreadsheet, the export file is created locally and shared only to destinations you explicitly select via the iOS share sheet.</li>
+        </ul>
+
+        <h2>2. Apple Health (HealthKit) Data Commitment</h2>
+        <p>With your explicit OS-level permission, L4NE Train may read workouts, lap splits, sleep duration, heart rate variability (HRV), resting heart rate, and VO2 Max from Apple Health, and optionally save completed training sessions back to Apple Health.</p>
+        <p>In strict compliance with <strong>Apple App Store Review Guideline 5.1.3</strong>:</p>
+        <ul>
+          <li>Apple Health data is processed <strong>100% locally on your device</strong> solely to display recovery indicators and auto-fill training splits.</li>
+          <li>Apple Health data is <strong>never</strong> sent to external servers, <strong>never</strong> shared with third parties, and <strong>never</strong> used for advertising, marketing, user profiling, or data mining.</li>
+          <li>You can grant, limit, or revoke Health permissions at any time in <em>iOS Settings → Health → Data Access &amp; Devices → L4NE Train</em>.</li>
+        </ul>
+
+        <h2>3. Online Advertising &amp; Consent Disclosure</h2>
+        <ul>
+          <li><strong>Offline Mode is Always Ad-Free:</strong> When your device is offline (such as poolside or on the track without network connectivity), L4NE Train operates at 100% functionality with zero ads and zero network requests.</li>
+          <li><strong>Online Advertising:</strong> To help keep L4NE Train free, the app may display advertisements (such as Google AdMob) only when an active internet connection is present and subject to your privacy consent choices.</li>
+          <li><strong>Consent &amp; ATT:</strong> Where required (including the EEA/UK under GDPR/ePrivacy), L4NE Train requests your consent before serving personalized ads. On iOS, personalized advertising identifiers (IDFA) are never accessed unless you explicitly tap <em>Allow</em> on Apple's App Tracking Transparency (ATT) prompt. You may choose non-personalized ads or update your preferences at any time inside the app's Settings.</li>
+          <li><strong>Strict Isolation:</strong> Advertising partners never receive access to your local SQLite training logs or Apple Health data. For details on how Google processes advertising data when you view online ads, please refer to <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google's Advertising Privacy Policy</a> and our <a href="cookies.html">Cookies, Identifiers &amp; Advertising Policy</a>.</li>
+        </ul>
+
+        <h2>4. Data Retention &amp; Deletion</h2>
+        <p>Because L4NE Train stores your training and recovery records strictly on your own device, you have complete control over retention and deletion. You may delete entries individually inside the app at any time or uninstall L4NE Train to permanently remove the local database from your device.</p>
+
+        <h2>5. Your Rights (GDPR, UK GDPR &amp; Regional Privacy Laws)</h2>
+        <p>Under the General Data Protection Regulation (GDPR) and comparable privacy laws, you have rights of access, rectification, portability, restriction, objection, and erasure. Because the developer does not collect or store your personal training data on remote servers, you can exercise data portability (JSON/CSV export) and erasure directly on your device at any time. For advertising consent preferences, you may withdraw or modify consent anytime via the app's Privacy &amp; Ad Settings or iOS Tracking Settings.</p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>L4NE Train does not knowingly collect personal information from children under 13 (or the applicable digital consent age in your jurisdiction, such as 15 in Greece or 16 in certain EU member states). Local-first training logs remain strictly on the user's device.</p>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy as new features or regulatory requirements arise. Material updates will be reflected by updating the effective date at the top of this page and inside the app's Legal section.</p>
+
+        <h2>8. Contact</h2>
+        <p>If you have any questions about this Privacy Policy or data protection in L4NE Train, please contact the developer:</p>
+        <ul>
+          <li><strong>Developer:</strong> John Akrivos (L4NE Performance)</li>
+          <li><strong>Website:</strong> <a href="https://l4ne.gr" target="_blank" rel="noopener">l4ne.gr</a></li>
+          <li><strong>Email:</strong> <a href="mailto:l4ne.athletics@gmail.com">l4ne.athletics@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div data-lang="el">
+        <h1>Πολιτική Απορρήτου</h1>
+        <p class="meta">Ημερομηνία Ισχύος: Απρίλιος 2026 &nbsp;|&nbsp; Εφαρμογή: <strong>L4NE Train</strong> &nbsp;|&nbsp; Δημιουργός: Ιωάννης Ακριβός (L4NE Performance)</p>
+
+        <p>Το <strong>L4NE Train</strong> έχει σχεδιαστεί εξ αρχής ως μια <strong>100% local-first</strong> εφαρμογή αθλητικής προπόνησης. Πιστεύουμε ότι τα περάσματα (splits), τα ρεκόρ και οι δείκτες αποκατάστασης ανήκουν αποκλειστικά σε εσένα.</p>
+
+        <div class="callout">
+          <strong>Σύνοψη Απορρήτου</strong>
+          Η βάση δεδομένων των προπονήσεών σου παραμένει αποκλειστικά στη συσκευή σου (τοπικό SQLite). Δεν λειτουργούμε απομακρυσμένους διακομιστές, δεν απαιτούμε λογαριασμό χρήστη και <strong>ποτέ</strong> δεν μεταφέρουμε, πουλάμε ή κοινοποιούμε δεδομένα του Apple Health (HealthKit) σε διαφημιστές ή τρίτους.
+        </div>
+
+        <h2>1. Τοπική Αποθήκευση Δεδομένων (Χωρίς Cloud Δημιουργού)</h2>
+        <ul>
+          <li>Όλα τα πρότυπα προπονήσεων, οι καταγεγραμμένες συνεδρίες, τα splits, τα ατομικά ρεκόρ, οι προβλέψεις αγώνων και οι σημειώσεις αποθηκεύονται τοπικά στον ιδιωτικό χώρο της εφαρμογής στη συσκευή σου.</li>
+          <li>Το L4NE Train δεν απαιτεί εγγραφή, email ή λογαριασμό cloud για τη λειτουργία του.</li>
+          <li>Όταν εξάγεις αντίγραφο ασφαλείας JSON ή αρχείο CSV, το αρχείο δημιουργείται τοπικά και κοινοποιείται μόνο όπου εσύ επιλέξεις μέσω του iOS Share Sheet.</li>
+        </ul>
+
+        <h2>2. Δέσμευση Προστασίας Apple Health (HealthKit)</h2>
+        <p>Μόνο με τη ρητή άδειά σου σε επίπεδο λειτουργικού συστήματος, το L4NE Train μπορεί να διαβάζει προπονήσεις, splits, διάρκεια ύπνου, μεταβλητότητα καρδιακού ρυθμού (HRV), παλμούς ηρεμίας και VO2 Max από το Apple Health, καθώς και να αποθηκεύει προαιρετικά ολοκληρωμένες προπονήσεις πίσω στο Apple Health.</p>
+        <p>Σε αυστηρή συμμόρφωση με την <strong>Οδηγία 5.1.3 του Apple App Store Review</strong>:</p>
+        <ul>
+          <li>Τα δεδομένα του Apple Health υποβάλλονται σε επεξεργασία <strong>100% τοπικά στη συσκευή σου</strong>, αποκλειστικά για την εμφάνιση δεικτών αποκατάστασης και την αυτόματη συμπλήρωση splits.</li>
+          <li>Τα δεδομένα του Apple Health <strong>δεν αποστέλλονται ποτέ</strong> σε εξωτερικούς διακομιστές, <strong>δεν κοινοποιούνται ποτέ</strong> σε τρίτους και <strong>δεν χρησιμοποιούνται ποτέ</strong> για διαφήμιση, marketing, δημιουργία προφίλ ή data mining.</li>
+          <li>Μπορείς να τροποποιήσεις ή να ανακαλέσεις τις άδειες Υγείας ανά πάσα στιγμή από <em>Ρυθμίσεις iOS → Υγεία → Πρόσβαση δεδομένων &amp; συσκευές → L4NE Train</em>.</li>
+        </ul>
+
+        <h2>3. Διαφάνεια Online Διαφημίσεων &amp; Συγκατάθεσης</h2>
+        <ul>
+          <li><strong>Η Λειτουργία Εκτός Σύνδεσης (Offline) είναι Πάντα Χωρίς Διαφημίσεις:</strong> Όταν δεν έχεις σύνδεση στο διαδίκτυο (π.χ. στην πισίνα ή στο στάδιο), το L4NE Train λειτουργεί στο 100% χωρίς καμία διαφήμιση και χωρίς αιτήματα δικτύου.</li>
+          <li><strong>Online Διαφημίσεις:</strong> Για να παραμένει το L4NE Train δωρεάν, η εφαρμογή ενδέχεται να εμφανίζει διαφημίσεις (π.χ. Google AdMob) μόνο όταν υπάρχει ενεργή σύνδεση στο διαδίκτυο και σύμφωνα με τις επιλογές συγκατάθεσής σου.</li>
+          <li><strong>Συγκατάθεση GDPR &amp; Apple ATT:</strong> Όπου απαιτείται (συμπεριλαμβανομένου του ΕΟΧ/ΕΕ βάσει GDPR και ePrivacy), το L4NE Train ζητά τη συγκατάθεσή σου πριν από την εμφάνιση εξατομικευμένων διαφημίσεων. Στο iOS, δεν γίνεται πρόσβαση σε διαφημιστικά αναγνωριστικά (IDFA) εκτός αν πατήσεις ρητά <em>Επιτρέπεται</em> στο μήνυμα App Tracking Transparency (ATT) της Apple. Μπορείς να επιλέξεις μη εξατομικευμένες διαφημίσεις ή να αλλάξεις τις προτιμήσεις σου οποτεδήποτε από τις Ρυθμίσεις της εφαρμογής.</li>
+          <li><strong>Αυστηρός Διαχωρισμός:</strong> Οι διαφημιστικοί συνεργάτες δεν έχουν ποτέ πρόσβαση στη τοπική βάση προπονήσεων SQLite ούτε στα δεδομένα του Apple Health. Δες επίσης την <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Πολιτική Διαφημίσεων της Google</a> και την <a href="cookies.html">Πολιτική Cookies, Αναγνωριστικών &amp; Διαφημίσεων</a>.</li>
+        </ul>
+
+        <h2>4. Διατήρηση &amp; Διαγραφή Δεδομένων</h2>
+        <p>Επειδή το L4NE Train αποθηκεύει όλα τα προπονητικά δεδομένα αποκλειστικά στη συσκευή σου, έχεις πλήρη έλεγχο διατήρησης και διαγραφής. Μπορείς να διαγράψεις καταχωρήσεις μεμονωμένα μέσα από την εφαρμογή ανά πάσα στιγμή ή να απεγκαταστήσεις το L4NE Train για μόνιμη διαγραφή όλων των τοπικών δεδομένων.</p>
+
+        <h2>5. Τα Δικαιώματά σου (GDPR &amp; Ευρωπαϊκή Νομοθεσία)</h2>
+        <p>Βάσει του Γενικού Κανονισμού για την Προστασία Δεδομένων (GDPR / ΕΕ 2016/679), διαθέτεις δικαίωμα πρόσβασης, διόρθωσης, φορητότητας, περιορισμού, εναντίωσης και διαγραφής. Εφόσον ο δημιουργός δεν συλλέγει ούτε αποθηκεύει προσωπικά σου δεδομένα σε απομακρυσμένους διακομιστές, μπορείς να ασκείς απευθείας τη φορητότητα (εξαγωγή JSON/CSV) και τη διαγραφή από τη συσκευή σου. Για τις διαφημιστικές προτιμήσεις, μπορείς να ανακαλέσεις τη συγκατάθεσή σου ανά πάσα στιγμή από τις Ρυθμίσεις Απορρήτου &amp; Διαφημίσεων της εφαρμογής ή τις Ρυθμίσεις Παρακολούθησης του iOS.</p>
+
+        <h2>6. Απόρρητο Ανηλίκων</h2>
+        <p>Το L4NE Train δεν συλλέγει εν γνώσει του προσωπικά δεδομένα από παιδιά κάτω των 15 ετών στην Ελλάδα (ή του ισχύοντος ορίου ψηφιακής συναίνεσης ανά χώρα). Όλες οι καταγραφές προπονήσεων παραμένουν αυστηρά τοπικά στη συσκευή.</p>
+
+        <h2>7. Αλλαγές στην Πολιτική</h2>
+        <p>Ενδέχεται να ενημερώνουμε την παρούσα Πολιτική Απορρήτου όταν προστίθενται νέες λειτουργίες ή νομικές απαιτήσεις. Κάθε ουσιώδης αλλαγή θα αποτυπώνεται με ενημέρωση της ημερομηνίας ισχύος στην κορυφή αυτής της σελίδας.</p>
+
+        <h2>8. Επικοινωνία</h2>
+        <p>Για οποιαδήποτε ερώτηση σχετικά με την παρούσα Πολιτική Απορρήτου ή την προστασία δεδομένων στο L4NE Train, επικοινώνησε με τον δημιουργό:</p>
+        <ul>
+          <li><strong>Δημιουργός:</strong> Ιωάννης Ακριβός (L4NE Performance)</li>
+          <li><strong>Ιστοσελίδα:</strong> <a href="https://l4ne.gr" target="_blank" rel="noopener">l4ne.gr</a></li>
+          <li><strong>Email:</strong> <a href="mailto:l4ne.athletics@gmail.com">l4ne.athletics@gmail.com</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <span>© 2026 John Akrivos — L4NE Train / L4NE Performance</span>
+    <span><a href="index.html">Legal Center</a></span>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      const normalized = (lang === 'el') ? 'el' : 'en';
+      document.documentElement.lang = normalized;
+      try { localStorage.setItem('l4ne_legal_lang', normalized); } catch (e) {}
+      document.getElementById('btn-en').classList.toggle('active', normalized === 'en');
+      document.getElementById('btn-el').classList.toggle('active', normalized === 'el');
+    }
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('lang');
+      let saved = null;
+      try { saved = localStorage.getItem('l4ne_legal_lang'); } catch (e) {}
+      const browser = (navigator.language || '').toLowerCase().startsWith('el') ? 'el' : 'en';
+      setLang(q || saved || browser);
+    })();
+  </script>
+</body>
+</html>

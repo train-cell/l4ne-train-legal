@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — L4NE Train</title>
-  <meta name="description" content="Privacy Policy for L4NE Train: local-first training database, Apple Health (HealthKit) protection, online advertising disclosures, and GDPR rights.">
+  <meta name="description" content="Privacy Policy for L4NE Train: local-first training database, Apple Health (HealthKit) &amp; Android Health Connect Limited Use protection, online advertising disclosures, and GDPR rights.">
   <style>
     :root {
       --bg: #f5f8fc;
@@ -221,38 +221,64 @@
 
         <div class="callout">
           <strong>Key Privacy Summary</strong>
-          Your training database stays strictly on your device in a local SQLite database. We do not operate developer cloud servers, do not require user accounts, and <strong>never</strong> upload, sell, or share your Apple Health (HealthKit) data with advertisers or any third party.
+          Your training database stays strictly on your device in a local SQLite database. We do not operate developer cloud servers, do not require user accounts, and <strong>never</strong> upload, sell, or share your Apple Health (HealthKit) or Android Health Connect data with advertisers, ad networks, or any third party.
         </div>
 
         <h2>1. Local-First Data Storage (Zero Developer Cloud)</h2>
         <ul>
-          <li>All training templates, logged sessions, lap splits, personal bests, race predictions, and notes are stored locally inside your device's private application sandbox.</li>
+          <li>All training templates, logged sessions, lap splits, personal bests, race predictions, and notes are stored locally inside your device's private application sandbox (iOS or Android).</li>
           <li>L4NE Train requires no login, email registration, or cloud account to use.</li>
-          <li>When you choose to export a JSON backup or CSV spreadsheet, the export file is created locally and shared only to destinations you explicitly select via the iOS share sheet.</li>
+          <li>When you choose to export a JSON backup or CSV spreadsheet, the export file is created locally and shared only to destinations you explicitly select via the iOS or Android system share sheet.</li>
         </ul>
 
-        <h2>2. Apple Health (HealthKit) Data Commitment</h2>
-        <p>With your explicit OS-level permission, L4NE Train may read workouts, lap splits, sleep duration, heart rate variability (HRV), resting heart rate, and VO2 Max from Apple Health, and optionally save completed training sessions back to Apple Health.</p>
-        <p>In strict compliance with <strong>Apple App Store Review Guideline 5.1.3</strong>:</p>
+        <h2>2. Health Data Commitment: Apple Health (iOS) &amp; Android Health Connect</h2>
+        <p>With your explicit OS-level permission, L4NE Train integrates with <strong>Apple Health (HealthKit)</strong> on iOS and <strong>Android Health Connect</strong> on Android solely to enhance your local training log and recovery view.</p>
+
+        <p><strong>Apple Health (HealthKit on iOS — Guideline 5.1.3 Compliance):</strong></p>
         <ul>
-          <li>Apple Health data is processed <strong>100% locally on your device</strong> solely to display recovery indicators and auto-fill training splits.</li>
+          <li>L4NE Train may read workouts, lap splits, distance, active energy, heart rate, sleep duration, heart rate variability (HRV), resting heart rate, and VO₂ Max from Apple Health, and optionally save completed training sessions back to Apple Health.</li>
+          <li>In strict compliance with <strong>Apple App Store Review Guideline 5.1.3</strong>, Apple Health data is processed <strong>100% locally on your device</strong> solely to display recovery indicators and auto-fill training splits.</li>
           <li>Apple Health data is <strong>never</strong> sent to external servers, <strong>never</strong> shared with third parties, and <strong>never</strong> used for advertising, marketing, user profiling, or data mining.</li>
-          <li>You can grant, limit, or revoke Health permissions at any time in <em>iOS Settings → Health → Data Access &amp; Devices → L4NE Train</em>.</li>
+          <li>You can grant, limit, or revoke permissions at any time in <em>iOS Settings → Health → Data Access &amp; Devices → L4NE Train</em>.</li>
         </ul>
 
-        <h2>3. Online Advertising &amp; Consent Disclosure</h2>
+        <p><strong>Android Health Connect (on Android — Permissions &amp; Limited Use Policy):</strong></p>
         <ul>
-          <li><strong>Offline Mode is Always Ad-Free:</strong> When your device is offline (such as poolside or on the track without network connectivity), L4NE Train operates at 100% functionality with zero ads and zero network requests.</li>
-          <li><strong>Online Advertising:</strong> To help keep L4NE Train free, the app may display advertisements (such as Google AdMob) only when an active internet connection is present and subject to your privacy consent choices.</li>
-          <li><strong>Consent &amp; ATT:</strong> Where required (including the EEA/UK under GDPR/ePrivacy), L4NE Train requests your consent before serving personalized ads. On iOS, personalized advertising identifiers (IDFA) are never accessed unless you explicitly tap <em>Allow</em> on Apple's App Tracking Transparency (ATT) prompt. You may choose non-personalized ads or update your preferences at any time inside the app's Settings.</li>
-          <li><strong>Strict Isolation:</strong> Advertising partners never receive access to your local SQLite training logs or Apple Health data. For details on how Google processes advertising data when you view online ads, please refer to <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google's Advertising Privacy Policy</a> and our <a href="cookies.html">Cookies, Identifiers &amp; Advertising Policy</a>.</li>
+          <li>When explicitly granted by you on Android, L4NE Train requests only the following Health Connect data types:
+            <ul>
+              <li><strong>Exercise Sessions</strong> (Read &amp; Write) — import recorded workouts/laps and optionally export completed L4NE Train sessions</li>
+              <li><strong>Distance</strong> (Read &amp; Write) — compute pace per 100m, volume totals, and export logged set distances</li>
+              <li><strong>Total Calories Burned</strong> (Read) — display energy expenditure context on imported workouts</li>
+              <li><strong>Heart Rate</strong> (Read) — display workout heart rate context alongside imported splits</li>
+              <li><strong>Sleep</strong> (Read) — display recent nightly sleep duration in your local Recovery card</li>
+              <li><strong>Heart Rate Variability (RMSSD)</strong> (Read) — display local HRV readiness context</li>
+              <li><strong>Resting Heart Rate</strong> (Read) — display daily resting heart rate trend on-device</li>
+              <li><strong>VO₂ Max</strong> (Read) — display latest aerobic fitness estimate inside your local Health Hub</li>
+            </ul>
+          </li>
+          <li>You can review, restrict, or revoke Health Connect permissions at any time in <em>Android Settings → Health Connect → App permissions → L4NE Train</em>.</li>
+        </ul>
+
+        <div class="callout">
+          <strong>Google Play Health Connect Limited Use Policy</strong>
+          The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited Use requirements. All Health Connect data is processed exclusively on your device in local storage, is never transmitted to external servers, and is never shared with advertisers, ad networks (including Google AdMob), or data brokers.
+        </div>
+
+        <h2>3. Online Advertising, Tracking &amp; Consent Disclosure</h2>
+        <ul>
+          <li><strong>Offline Mode is Always 100% Ad-Free:</strong> When your device is offline (such as poolside, on the track, or in Airplane Mode), L4NE Train operates at 100% functionality with zero ads and zero network requests.</li>
+          <li><strong>Online Advertising:</strong> To help keep L4NE Train free, the app may display non-intrusive banner advertisements (via Google AdMob) only when an active internet connection is present and subject to your privacy consent choices.</li>
+          <li><strong>Google UMP (GDPR / EEA &amp; UK Consent):</strong> Where required (including the EEA and UK under GDPR/ePrivacy), L4NE Train uses Google's User Messaging Platform (UMP) to request your consent before serving personalized ads. You may choose non-personalized ads (<code>npa=1</code>) or update your consent preferences at any time inside the app's Settings.</li>
+          <li><strong>iOS App Tracking Transparency (ATT):</strong> On iOS, personalized advertising identifiers (IDFA) are never accessed unless you explicitly tap <em>Allow</em> on Apple's App Tracking Transparency (ATT) prompt.</li>
+          <li><strong>Android Advertising ID (AD_ID):</strong> On Android, Google Mobile Ads may access the Android Advertising ID strictly when online and subject to your Google UMP consent and Android system ad settings. You may opt out of personalized ads, reset, or delete your Advertising ID anytime in <em>Android Settings → Google → Ads</em>.</li>
+          <li><strong>Strict Isolation:</strong> Advertising partners (including Google AdMob) never receive access to your local SQLite training logs, Apple Health (HealthKit) data, or Android Health Connect data. For details on how Google processes advertising data when you view online ads, please refer to <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google's Advertising Privacy Policy</a> and our <a href="cookies.html">Cookies, Identifiers &amp; Advertising Policy</a>.</li>
         </ul>
 
         <h2>4. Data Retention &amp; Deletion</h2>
         <p>Because L4NE Train stores your training and recovery records strictly on your own device, you have complete control over retention and deletion. You may delete entries individually inside the app at any time or uninstall L4NE Train to permanently remove the local database from your device.</p>
 
         <h2>5. Your Rights (GDPR, UK GDPR &amp; Regional Privacy Laws)</h2>
-        <p>Under the General Data Protection Regulation (GDPR) and comparable privacy laws, you have rights of access, rectification, portability, restriction, objection, and erasure. Because the developer does not collect or store your personal training data on remote servers, you can exercise data portability (JSON/CSV export) and erasure directly on your device at any time. For advertising consent preferences, you may withdraw or modify consent anytime via the app's Privacy &amp; Ad Settings or iOS Tracking Settings.</p>
+        <p>Under the General Data Protection Regulation (GDPR) and comparable privacy laws, you have rights of access, rectification, portability, restriction, objection, and erasure. Because the developer does not collect or store your personal training data on remote servers, you can exercise data portability (JSON/CSV export) and erasure directly on your device at any time. For advertising consent preferences, you may withdraw or modify consent anytime via the app's Privacy &amp; Ad Settings, iOS Tracking Settings, or Android Ads Settings.</p>
 
         <h2>6. Children's Privacy</h2>
         <p>L4NE Train does not knowingly collect personal information from children under 13 (or the applicable digital consent age in your jurisdiction, such as 15 in Greece or 16 in certain EU member states). Local-first training logs remain strictly on the user's device.</p>
@@ -277,38 +303,64 @@
 
         <div class="callout">
           <strong>Σύνοψη Απορρήτου</strong>
-          Η βάση δεδομένων των προπονήσεών σου παραμένει αποκλειστικά στη συσκευή σου (τοπικό SQLite). Δεν λειτουργούμε απομακρυσμένους διακομιστές, δεν απαιτούμε λογαριασμό χρήστη και <strong>ποτέ</strong> δεν μεταφέρουμε, πουλάμε ή κοινοποιούμε δεδομένα του Apple Health (HealthKit) σε διαφημιστές ή τρίτους.
+          Η βάση δεδομένων των προπονήσεών σου παραμένει αποκλειστικά στη συσκευή σου (τοπικό SQLite). Δεν λειτουργούμε απομακρυσμένους διακομιστές, δεν απαιτούμε λογαριασμό χρήστη και <strong>ποτέ</strong> δεν μεταφέρουμε, πουλάμε ή κοινοποιούμε δεδομένα του Apple Health (HealthKit) ή του Android Health Connect σε διαφημιστές, διαφημιστικά δίκτυα ή τρίτους.
         </div>
 
         <h2>1. Τοπική Αποθήκευση Δεδομένων (Χωρίς Cloud Δημιουργού)</h2>
         <ul>
-          <li>Όλα τα πρότυπα προπονήσεων, οι καταγεγραμμένες συνεδρίες, τα splits, τα ατομικά ρεκόρ, οι προβλέψεις αγώνων και οι σημειώσεις αποθηκεύονται τοπικά στον ιδιωτικό χώρο της εφαρμογής στη συσκευή σου.</li>
+          <li>Όλα τα πρότυπα προπονήσεων, οι καταγεγραμμένες συνεδρίες, τα splits, τα ατομικά ρεκόρ, οι προβλέψεις αγώνων και οι σημειώσεις αποθηκεύονται τοπικά στον ιδιωτικό χώρο της εφαρμογής στη συσκευή σου (iOS ή Android).</li>
           <li>Το L4NE Train δεν απαιτεί εγγραφή, email ή λογαριασμό cloud για τη λειτουργία του.</li>
-          <li>Όταν εξάγεις αντίγραφο ασφαλείας JSON ή αρχείο CSV, το αρχείο δημιουργείται τοπικά και κοινοποιείται μόνο όπου εσύ επιλέξεις μέσω του iOS Share Sheet.</li>
+          <li>Όταν εξάγεις αντίγραφο ασφαλείας JSON ή αρχείο CSV, το αρχείο δημιουργείται τοπικά και κοινοποιείται μόνο όπου εσύ επιλέξεις μέσω του συστήματος κοινοποίησης (Share Sheet) του iOS ή του Android.</li>
         </ul>
 
-        <h2>2. Δέσμευση Προστασίας Apple Health (HealthKit)</h2>
-        <p>Μόνο με τη ρητή άδειά σου σε επίπεδο λειτουργικού συστήματος, το L4NE Train μπορεί να διαβάζει προπονήσεις, splits, διάρκεια ύπνου, μεταβλητότητα καρδιακού ρυθμού (HRV), παλμούς ηρεμίας και VO2 Max από το Apple Health, καθώς και να αποθηκεύει προαιρετικά ολοκληρωμένες προπονήσεις πίσω στο Apple Health.</p>
-        <p>Σε αυστηρή συμμόρφωση με την <strong>Οδηγία 5.1.3 του Apple App Store Review</strong>:</p>
+        <h2>2. Δέσμευση Προστασίας Δεδομένων Υγείας: Apple Health (iOS) &amp; Android Health Connect</h2>
+        <p>Μόνο με τη ρητή άδειά σου σε επίπεδο λειτουργικού συστήματος, το L4NE Train συνδέεται με το <strong>Apple Health (HealthKit)</strong> στο iOS και με το <strong>Android Health Connect</strong> στο Android, αποκλειστικά για το τοπικό ημερολόγιο προπονήσεων και τους δείκτες αποκατάστασής σου.</p>
+
+        <p><strong>Apple Health (HealthKit στο iOS — Οδηγία 5.1.3 Apple App Store Review):</strong></p>
         <ul>
-          <li>Τα δεδομένα του Apple Health υποβάλλονται σε επεξεργασία <strong>100% τοπικά στη συσκευή σου</strong>, αποκλειστικά για την εμφάνιση δεικτών αποκατάστασης και την αυτόματη συμπλήρωση splits.</li>
+          <li>Το L4NE Train μπορεί να διαβάζει προπονήσεις, splits, απόσταση, θερμίδες, καρδιακό ρυθμό, διάρκεια ύπνου, μεταβλητότητα καρδιακού ρυθμού (HRV), παλμούς ηρεμίας και VO₂ Max από το Apple Health, καθώς και να αποθηκεύει προαιρετικά ολοκληρωμένες προπονήσεις πίσω στο Apple Health.</li>
+          <li>Σε αυστηρή συμμόρφωση με την <strong>Οδηγία 5.1.3 του Apple App Store Review</strong>, τα δεδομένα του Apple Health υποβάλλονται σε επεξεργασία <strong>100% τοπικά στη συσκευή σου</strong> αποκλειστικά για την εμφάνιση δεικτών αποκατάστασης και την αυτόματη συμπλήρωση splits.</li>
           <li>Τα δεδομένα του Apple Health <strong>δεν αποστέλλονται ποτέ</strong> σε εξωτερικούς διακομιστές, <strong>δεν κοινοποιούνται ποτέ</strong> σε τρίτους και <strong>δεν χρησιμοποιούνται ποτέ</strong> για διαφήμιση, marketing, δημιουργία προφίλ ή data mining.</li>
           <li>Μπορείς να τροποποιήσεις ή να ανακαλέσεις τις άδειες Υγείας ανά πάσα στιγμή από <em>Ρυθμίσεις iOS → Υγεία → Πρόσβαση δεδομένων &amp; συσκευές → L4NE Train</em>.</li>
         </ul>
 
-        <h2>3. Διαφάνεια Online Διαφημίσεων &amp; Συγκατάθεσης</h2>
+        <p><strong>Android Health Connect (στο Android — Δικαιώματα &amp; Πολιτική Περιορισμένης Χρήσης):</strong></p>
         <ul>
-          <li><strong>Η Λειτουργία Εκτός Σύνδεσης (Offline) είναι Πάντα Χωρίς Διαφημίσεις:</strong> Όταν δεν έχεις σύνδεση στο διαδίκτυο (π.χ. στην πισίνα ή στο στάδιο), το L4NE Train λειτουργεί στο 100% χωρίς καμία διαφήμιση και χωρίς αιτήματα δικτύου.</li>
-          <li><strong>Online Διαφημίσεις:</strong> Για να παραμένει το L4NE Train δωρεάν, η εφαρμογή ενδέχεται να εμφανίζει διαφημίσεις (π.χ. Google AdMob) μόνο όταν υπάρχει ενεργή σύνδεση στο διαδίκτυο και σύμφωνα με τις επιλογές συγκατάθεσής σου.</li>
-          <li><strong>Συγκατάθεση GDPR &amp; Apple ATT:</strong> Όπου απαιτείται (συμπεριλαμβανομένου του ΕΟΧ/ΕΕ βάσει GDPR και ePrivacy), το L4NE Train ζητά τη συγκατάθεσή σου πριν από την εμφάνιση εξατομικευμένων διαφημίσεων. Στο iOS, δεν γίνεται πρόσβαση σε διαφημιστικά αναγνωριστικά (IDFA) εκτός αν πατήσεις ρητά <em>Επιτρέπεται</em> στο μήνυμα App Tracking Transparency (ATT) της Apple. Μπορείς να επιλέξεις μη εξατομικευμένες διαφημίσεις ή να αλλάξεις τις προτιμήσεις σου οποτεδήποτε από τις Ρυθμίσεις της εφαρμογής.</li>
-          <li><strong>Αυστηρός Διαχωρισμός:</strong> Οι διαφημιστικοί συνεργάτες δεν έχουν ποτέ πρόσβαση στη τοπική βάση προπονήσεων SQLite ούτε στα δεδομένα του Apple Health. Δες επίσης την <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Πολιτική Διαφημίσεων της Google</a> και την <a href="cookies.html">Πολιτική Cookies, Αναγνωριστικών &amp; Διαφημίσεων</a>.</li>
+          <li>Εφόσον δώσεις ρητή άδεια στο Android, το L4NE Train ζητά μόνο τους εξής τύπους δεδομένων του Health Connect:
+            <ul>
+              <li><strong>Συνεδρίες Άσκησης (Exercise Sessions)</strong> (Ανάγνωση &amp; Εγγραφή) — εισαγωγή καταγεγραμμένων προπονήσεων/laps και προαιρετική εξαγωγή ολοκληρωμένων προπονήσεων του L4NE Train</li>
+              <li><strong>Απόσταση (Distance)</strong> (Ανάγνωση &amp; Εγγραφή) — υπολογισμός ρυθμού ανά 100m, συνολικού όγκου και εξαγωγή αποστάσεων σετ</li>
+              <li><strong>Συνολικές Θερμίδες (Total Calories Burned)</strong> (Ανάγνωση) — εμφάνιση ενεργειακής δαπάνης σε εισαγόμενες προπονήσεις</li>
+              <li><strong>Καρδιακός Ρυθμός (Heart Rate)</strong> (Ανάγνωση) — εμφάνιση καρδιακού ρυθμού προπόνησης δίπλα στα splits</li>
+              <li><strong>Ύπνος (Sleep)</strong> (Ανάγνωση) — εμφάνιση πρόσφατης διάρκειας ύπνου στην τοπική κάρτα Αποκατάστασης</li>
+              <li><strong>Μεταβλητότητα Καρδιακού Ρυθμού / HRV (RMSSD)</strong> (Ανάγνωση) — τοπική ένδειξη ετοιμότητας HRV</li>
+              <li><strong>Καρδιακός Ρυθμός Ηρεμίας (Resting Heart Rate)</strong> (Ανάγνωση) — ημερήσια τάση παλμών ηρεμίας στη συσκευή</li>
+              <li><strong>VO₂ Max</strong> (Ανάγνωση) — εμφάνιση τελευταίας εκτίμησης αερόβιας ικανότητας στο τοπικό Health Hub</li>
+            </ul>
+          </li>
+          <li>Μπορείς να ελέγξεις, να περιορίσεις ή να ανακαλέσεις τις άδειες ανά πάσα στιγμή από <em>Ρυθμίσεις Android → Health Connect → Δικαιώματα εφαρμογών → L4NE Train</em>.</li>
+        </ul>
+
+        <div class="callout">
+          <strong>Πολιτική Περιορισμένης Χρήσης Health Connect (Google Play Limited Use Policy)</strong>
+          Η χρήση πληροφοριών που λαμβάνονται από το Health Connect συμμορφώνεται πλήρως με την Πολιτική Δικαιωμάτων του Health Connect (Health Connect Permissions policy), συμπεριλαμβανομένων των απαιτήσεων Περιορισμένης Χρήσης (Limited Use). Όλα τα δεδομένα Health Connect υποβάλλονται σε επεξεργασία αποκλειστικά στη συσκευή σου σε τοπική αποθήκευση, δεν μεταδίδονται ποτέ σε εξωτερικούς διακομιστές και δεν κοινοποιούνται ποτέ σε διαφημιστές, διαφημιστικά δίκτυα (συμπεριλαμβανομένου του Google AdMob) ή μεσίτες δεδομένων (data brokers).
+        </div>
+
+        <h2>3. Διαφάνεια Online Διαφημίσεων, Αναγνωριστικών &amp; Συγκατάθεσης</h2>
+        <ul>
+          <li><strong>Η Λειτουργία Εκτός Σύνδεσης (Offline) είναι Πάντα 100% Χωρίς Διαφημίσεις:</strong> Όταν δεν έχεις σύνδεση στο διαδίκτυο (π.χ. στην πισίνα, στο στάδιο ή σε Λειτουργία Πτήσης), το L4NE Train λειτουργεί στο 100% χωρίς καμία διαφήμιση και χωρίς αιτήματα δικτύου.</li>
+          <li><strong>Online Διαφημίσεις:</strong> Για να παραμένει το L4NE Train δωρεάν, η εφαρμογή ενδέχεται να εμφανίζει μη παρεμβατικές διαφημίσεις banner (μέσω Google AdMob) μόνο όταν υπάρχει ενεργή σύνδεση στο διαδίκτυο και σύμφωνα με τις επιλογές συγκατάθεσής σου.</li>
+          <li><strong>Google UMP (Συγκατάθεση GDPR / ΕΟΧ &amp; ΗΒ):</strong> Όπου απαιτείται (συμπεριλαμβανομένου του ΕΟΧ/ΕΕ βάσει GDPR και ePrivacy), το L4NE Train χρησιμοποιεί την πλατφόρμα Google User Messaging Platform (UMP) για να ζητήσει τη συγκατάθεσή σου πριν από την εμφάνιση εξατομικευμένων διαφημίσεων. Μπορείς να επιλέξεις μη εξατομικευμένες διαφημίσεις (<code>npa=1</code>) ή να αλλάξεις τις προτιμήσεις σου οποτεδήποτε από τις Ρυθμίσεις της εφαρμογής.</li>
+          <li><strong>Apple App Tracking Transparency (ATT στο iOS):</strong> Στο iOS, δεν γίνεται πρόσβαση στο διαφημιστικό αναγνωριστικό (IDFA) εκτός αν πατήσεις ρητά <em>Επιτρέπεται</em> στο μήνυμα App Tracking Transparency (ATT) της Apple.</li>
+          <li><strong>Android Advertising ID (AD_ID στο Android):</strong> Στο Android, το Google Mobile Ads ενδέχεται να χρησιμοποιήσει το Android Advertising ID μόνο όταν είσαι online και βάσει της συγκατάθεσής σου (Google UMP) και των ρυθμίσεων διαφημίσεων του Android. Μπορείς να απενεργοποιήσεις την εξατομίκευση, να επαναφέρεις ή να διαγράψεις το Advertising ID οποτεδήποτε από <em>Ρυθμίσεις Android → Google → Διαφημίσεις</em>.</li>
+          <li><strong>Αυστηρός Διαχωρισμός:</strong> Οι διαφημιστικοί συνεργάτες (συμπεριλαμβανομένου του Google AdMob) δεν έχουν ποτέ πρόσβαση στη τοπική βάση προπονήσεων SQLite, στα δεδομένα του Apple Health (HealthKit) ούτε στα δεδομένα του Android Health Connect. Δες επίσης την <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Πολιτική Διαφημίσεων της Google</a> και την <a href="cookies.html">Πολιτική Cookies, Αναγνωριστικών &amp; Διαφημίσεων</a>.</li>
         </ul>
 
         <h2>4. Διατήρηση &amp; Διαγραφή Δεδομένων</h2>
         <p>Επειδή το L4NE Train αποθηκεύει όλα τα προπονητικά δεδομένα αποκλειστικά στη συσκευή σου, έχεις πλήρη έλεγχο διατήρησης και διαγραφής. Μπορείς να διαγράψεις καταχωρήσεις μεμονωμένα μέσα από την εφαρμογή ανά πάσα στιγμή ή να απεγκαταστήσεις το L4NE Train για μόνιμη διαγραφή όλων των τοπικών δεδομένων.</p>
 
         <h2>5. Τα Δικαιώματά σου (GDPR &amp; Ευρωπαϊκή Νομοθεσία)</h2>
-        <p>Βάσει του Γενικού Κανονισμού για την Προστασία Δεδομένων (GDPR / ΕΕ 2016/679), διαθέτεις δικαίωμα πρόσβασης, διόρθωσης, φορητότητας, περιορισμού, εναντίωσης και διαγραφής. Εφόσον ο δημιουργός δεν συλλέγει ούτε αποθηκεύει προσωπικά σου δεδομένα σε απομακρυσμένους διακομιστές, μπορείς να ασκείς απευθείας τη φορητότητα (εξαγωγή JSON/CSV) και τη διαγραφή από τη συσκευή σου. Για τις διαφημιστικές προτιμήσεις, μπορείς να ανακαλέσεις τη συγκατάθεσή σου ανά πάσα στιγμή από τις Ρυθμίσεις Απορρήτου &amp; Διαφημίσεων της εφαρμογής ή τις Ρυθμίσεις Παρακολούθησης του iOS.</p>
+        <p>Βάσει του Γενικού Κανονισμού για την Προστασία Δεδομένων (GDPR / ΕΕ 2016/679), διαθέτεις δικαίωμα πρόσβασης, διόρθωσης, φορητότητας, περιορισμού, εναντίωσης και διαγραφής. Εφόσον ο δημιουργός δεν συλλέγει ούτε αποθηκεύει προσωπικά σου δεδομένα σε απομακρυσμένους διακομιστές, μπορείς να ασκείς απευθείας τη φορητότητα (εξαγωγή JSON/CSV) και τη διαγραφή από τη συσκευή σου. Για τις διαφημιστικές προτιμήσεις, μπορείς να ανακαλέσεις τη συγκατάθεσή σου ανά πάσα στιγμή από τις Ρυθμίσεις Απορρήτου &amp; Διαφημίσεων της εφαρμογής, τις Ρυθμίσεις Παρακολούθησης του iOS ή τις Ρυθμίσεις Διαφημίσεων του Android.</p>
 
         <h2>6. Απόρρητο Ανηλίκων</h2>
         <p>Το L4NE Train δεν συλλέγει εν γνώσει του προσωπικά δεδομένα από παιδιά κάτω των 15 ετών στην Ελλάδα (ή του ισχύοντος ορίου ψηφιακής συναίνεσης ανά χώρα). Όλες οι καταγραφές προπονήσεων παραμένουν αυστηρά τοπικά στη συσκευή.</p>

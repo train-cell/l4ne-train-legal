@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cookies, Identifiers &amp; Advertising Policy — L4NE Train</title>
-  <meta name="description" content="Cookies, Mobile Identifiers &amp; Advertising Policy for L4NE Train: offline ad-free mode, online ads, GDPR/ePrivacy consent, Apple ATT, and how to manage preferences.">
+  <meta name="description" content="Cookies, Mobile Identifiers &amp; Advertising Policy for L4NE Train on iOS and Android: offline ad-free mode, online ads, Google UMP GDPR/ePrivacy consent, Apple ATT, Android Advertising ID, and how to manage preferences.">
   <style>
     :root {
       --bg: #f5f8fc;
@@ -160,7 +160,7 @@
         <h1>Cookies, Mobile Identifiers &amp; Advertising Policy</h1>
         <p class="meta">Effective Date: April 2026 &nbsp;|&nbsp; App: <strong>L4NE Train</strong></p>
 
-        <p>This policy explains clearly how <strong>L4NE Train</strong> handles local device storage, offline usage, mobile advertising identifiers, and user consent on iOS.</p>
+        <p>This policy explains clearly how <strong>L4NE Train</strong> handles local device storage, offline usage, mobile advertising identifiers, and user consent on both <strong>iOS</strong> and <strong>Android</strong>.</p>
 
         <div class="callout-ok">
           <strong>Offline Mode = 100% Ad-Free</strong>
@@ -188,12 +188,12 @@
               <td>Optional non-intrusive ads supporting the free app</td>
             </tr>
             <tr>
-              <td><strong>Apple Health Data</strong></td>
+              <td><strong>Apple Health &amp; Android Health Connect Data</strong></td>
               <td>Local-only, never shared</td>
               <td>Local-only, strictly isolated from ads</td>
             </tr>
             <tr>
-              <td><strong>Local Preferences (UserDefaults)</strong></td>
+              <td><strong>Local Preferences (UserDefaults / SharedPreferences)</strong></td>
               <td>Language, theme &amp; unit choices</td>
               <td>Language, theme, unit &amp; consent choices</td>
             </tr>
@@ -201,30 +201,32 @@
         </table>
 
         <h2>2. Strictly Necessary Local Storage</h2>
-        <p>L4NE Train uses on-device storage (<code>UserDefaults</code> and local SQLite) strictly necessary to remember your language (Greek/English), pool/track units, timer preferences, and your privacy/advertising consent status. This local storage is never used to track you across other apps or websites.</p>
+        <p>L4NE Train uses on-device storage (<code>UserDefaults</code> on iOS, <code>SharedPreferences</code> on Android, and local SQLite) strictly necessary to remember your language (Greek/English), pool/track units, timer preferences, and your privacy/advertising consent status. This local storage is never used to track you across other apps or websites.</p>
 
-        <h2>3. GDPR / ePrivacy Consent &amp; Apple App Tracking Transparency (ATT)</h2>
+        <h2>3. GDPR / ePrivacy Consent (Google UMP), Apple ATT &amp; Android Advertising ID</h2>
         <ul>
-          <li><strong>EEA / UK Consent:</strong> Before requesting personalized advertisements, L4NE Train presents a clear privacy consent choice allowing you to accept personalized ads or choose non-personalized contextual ads.</li>
-          <li><strong>Apple ATT:</strong> On iOS, L4NE Train does not access the Identifier for Advertisers (IDFA) unless you explicitly tap <em>Allow</em> on Apple's system tracking dialog. Selecting <em>Ask App Not to Track</em> still lets you use every training feature of L4NE Train without restriction.</li>
-          <li><strong>No Health Data in Advertising:</strong> In strict compliance with Apple Guideline 5.1.3, Apple Health (HealthKit) data and local training records are never exposed to advertising SDKs or ad partners.</li>
+          <li><strong>EEA / UK Consent (Google UMP):</strong> Before requesting personalized advertisements, L4NE Train uses Google's User Messaging Platform (UMP) to present a clear privacy consent choice allowing you to accept personalized ads or choose non-personalized contextual ads (<code>npa=1</code>).</li>
+          <li><strong>Apple ATT (iOS):</strong> On iOS, L4NE Train does not access the Identifier for Advertisers (IDFA) unless you explicitly tap <em>Allow</em> on Apple's system tracking dialog. Selecting <em>Ask App Not to Track</em> still lets you use every training feature of L4NE Train without restriction.</li>
+          <li><strong>Android Advertising ID (Android):</strong> On Android, Google Mobile Ads may access the Android Advertising ID (<code>AD_ID</code>) only while online and subject to your Google UMP consent and OS-level Ads settings. Opting out or deleting your Advertising ID never restricts any training feature.</li>
+          <li><strong>No Health Data in Advertising:</strong> In strict compliance with Apple Guideline 5.1.3 and Google Play's Health Connect Permissions &amp; Limited Use Policy, Apple Health (HealthKit) data, Android Health Connect data, and local training records are never exposed to advertising SDKs (including Google AdMob) or ad partners.</li>
         </ul>
 
         <h2>4. How to Change Your Preferences Anytime</h2>
         <ul>
           <li><strong>Inside L4NE Train:</strong> Open <em>Settings → Privacy &amp; Ad Preferences</em> to switch between personalized and non-personalized ads or review your consent status at any time.</li>
           <li><strong>In iOS Settings:</strong> Open <em>Settings → Privacy &amp; Security → Tracking</em> to toggle tracking permission for L4NE Train, or use <em>Settings → Privacy &amp; Security → Apple Advertising</em> to limit ad personalization system-wide.</li>
+          <li><strong>In Android Settings:</strong> Open <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>) to reset or delete your Android Advertising ID and manage ad personalization system-wide.</li>
         </ul>
 
-        <h2>5. Legal Web Pages</h2>
-        <p>These legal web pages themselves do not set advertising cookies or third-party trackers. Only a single local browser preference (<code>localStorage</code>) is used to remember whether you selected Greek or English.</p>
+        <h2>5. Legal Web Pages &amp; Contact</h2>
+        <p>These legal web pages themselves do not set advertising cookies or third-party trackers. Only a single local browser preference (<code>localStorage</code>) is used to remember whether you selected Greek or English. For questions, contact <a href="mailto:l4ne.athletics@gmail.com">l4ne.athletics@gmail.com</a> or visit <a href="https://l4ne.gr" target="_blank" rel="noopener">l4ne.gr</a>.</p>
       </div>
 
       <div data-lang="el">
         <h1>Πολιτική Cookies, Αναγνωριστικών &amp; Διαφημίσεων</h1>
         <p class="meta">Ημερομηνία Ισχύος: Απρίλιος 2026 &nbsp;|&nbsp; Εφαρμογή: <strong>L4NE Train</strong></p>
 
-        <p>Η παρούσα πολιτική εξηγεί με διαφάνεια πώς το <strong>L4NE Train</strong> διαχειρίζεται την τοπική αποθήκευση, τη λειτουργία εκτός σύνδεσης (offline), τα διαφημιστικά αναγνωριστικά κινητών και τη συγκατάθεση χρήστη στο iOS.</p>
+        <p>Η παρούσα πολιτική εξηγεί με διαφάνεια πώς το <strong>L4NE Train</strong> διαχειρίζεται την τοπική αποθήκευση, τη λειτουργία εκτός σύνδεσης (offline), τα διαφημιστικά αναγνωριστικά κινητών και τη συγκατάθεση χρήστη τόσο στο <strong>iOS</strong> όσο και στο <strong>Android</strong>.</p>
 
         <div class="callout-ok">
           <strong>Λειτουργία Εκτός Σύνδεσης (Offline) = 100% Χωρίς Διαφημίσεις</strong>
@@ -252,12 +254,12 @@
               <td>Μη παρεμβατικές διαφημίσεις για υποστήριξη της δωρεάν εφαρμογής</td>
             </tr>
             <tr>
-              <td><strong>Δεδομένα Apple Health</strong></td>
+              <td><strong>Δεδομένα Apple Health &amp; Android Health Connect</strong></td>
               <td>Μόνο τοπικά, καμία κοινοποίηση</td>
               <td>Μόνο τοπικά, πλήρως απομονωμένα από διαφημίσεις</td>
             </tr>
             <tr>
-              <td><strong>Τοπικές Προτιμήσεις (UserDefaults)</strong></td>
+              <td><strong>Τοπικές Προτιμήσεις (UserDefaults / SharedPreferences)</strong></td>
               <td>Γλώσσα, θέμα &amp; μονάδες μέτρησης</td>
               <td>Γλώσσα, θέμα, μονάδες &amp; επιλογή συγκατάθεσης</td>
             </tr>
@@ -265,23 +267,25 @@
         </table>
 
         <h2>2. Απολύτως Απαραίτητη Τοπική Αποθήκευση</h2>
-        <p>Το L4NE Train χρησιμοποιεί τοπική αποθήκευση στη συσκευή (<code>UserDefaults</code> και τοπικό SQLite) αποκλειστικά για να θυμάται τη γλώσσα (Ελληνικά/Αγγλικά), τις μονάδες μέτρησης, τις ρυθμίσεις χρονομέτρου και την επιλογή συγκατάθεσής σου. Δεν χρησιμοποιείται για παρακολούθηση σε άλλες εφαρμογές ή ιστότοπους.</p>
+        <p>Το L4NE Train χρησιμοποιεί τοπική αποθήκευση στη συσκευή (<code>UserDefaults</code> στο iOS, <code>SharedPreferences</code> στο Android και τοπικό SQLite) αποκλειστικά για να θυμάται τη γλώσσα (Ελληνικά/Αγγλικά), τις μονάδες μέτρησης, τις ρυθμίσεις χρονομέτρου και την επιλογή συγκατάθεσής σου. Δεν χρησιμοποιείται για παρακολούθηση σε άλλες εφαρμογές ή ιστότοπους.</p>
 
-        <h2>3. Συγκατάθεση GDPR / ePrivacy &amp; Apple App Tracking Transparency (ATT)</h2>
+        <h2>3. Συγκατάθεση GDPR / ePrivacy (Google UMP), Apple ATT &amp; Android Advertising ID</h2>
         <ul>
-          <li><strong>Συγκατάθεση ΕΕ / ΕΟΧ:</strong> Πριν από την προβολή εξατομικευμένων διαφημίσεων, το L4NE Train σου δίνει ξεκάθαρη επιλογή μεταξύ εξατομικευμένων και μη εξατομικευμένων διαφημίσεων.</li>
-          <li><strong>Apple ATT:</strong> Στο iOS, το L4NE Train δεν έχει πρόσβαση στο διαφημιστικό αναγνωριστικό (IDFA) εκτός αν πατήσεις ρητά <em>Επιτρέπεται</em> στο παράθυρο της Apple. Αν επιλέξεις <em>Αίτημα να μην παρακολουθεί η εφαρμογή</em>, διατηρείς πλήρη πρόσβαση σε όλες τις λειτουργίες προπόνησης.</li>
-          <li><strong>Μηδενική Χρήση Δεδομένων Υγείας:</strong> Σε απόλυτη συμμόρφωση με την Οδηγία 5.1.3 της Apple, τα δεδομένα του Apple Health (HealthKit) και το ιστορικό προπονήσεών σου δεν εκτίθενται ποτέ σε διαφημιστικά SDKs ή συνεργάτες.</li>
+          <li><strong>Συγκατάθεση ΕΕ / ΕΟΧ (Google UMP):</strong> Πριν από την προβολή εξατομικευμένων διαφημίσεων, το L4NE Train χρησιμοποιεί την πλατφόρμα Google User Messaging Platform (UMP) δίνοντάς σου ξεκάθαρη επιλογή μεταξύ εξατομικευμένων και μη εξατομικευμένων διαφημίσεων (<code>npa=1</code>).</li>
+          <li><strong>Apple ATT (iOS):</strong> Στο iOS, το L4NE Train δεν έχει πρόσβαση στο διαφημιστικό αναγνωριστικό (IDFA) εκτός αν πατήσεις ρητά <em>Επιτρέπεται</em> στο παράθυρο της Apple. Αν επιλέξεις <em>Αίτημα να μην παρακολουθεί η εφαρμογή</em>, διατηρείς πλήρη πρόσβαση σε όλες τις λειτουργίες προπόνησης.</li>
+          <li><strong>Android Advertising ID (Android):</strong> Στο Android, το Google Mobile Ads ενδέχεται να χρησιμοποιήσει το Android Advertising ID (<code>AD_ID</code>) μόνο όταν είσαι online και βάσει της συγκατάθεσής σου στο Google UMP και των ρυθμίσεων διαφημίσεων του Android. Η απενεργοποίηση ή διαγραφή του Advertising ID δεν περιορίζει καμία προπονητική λειτουργία.</li>
+          <li><strong>Μηδενική Χρήση Δεδομένων Υγείας:</strong> Σε απόλυτη συμμόρφωση με την Οδηγία 5.1.3 της Apple και την Πολιτική Περιορισμένης Χρήσης του Android Health Connect (Google Play), τα δεδομένα του Apple Health (HealthKit), του Android Health Connect και το ιστορικό προπονήσεών σου δεν εκτίθενται ποτέ σε διαφημιστικά SDKs (συμπεριλαμβανομένου του Google AdMob) ή συνεργάτες.</li>
         </ul>
 
         <h2>4. Πώς να Αλλάξεις τις Προτιμήσεις σου Οποτεδήποτε</h2>
         <ul>
           <li><strong>Μέσα στο L4NE Train:</strong> Άνοιξε <em>Ρυθμίσεις → Απόρρητο &amp; Προτιμήσεις Διαφημίσεων</em> για να αλλάξεις ή να ανακαλέσεις τη συγκατάθεσή σου ανά πάσα στιγμή.</li>
           <li><strong>Στις Ρυθμίσεις iOS:</strong> Άνοιξε <em>Ρυθμίσεις → Απόρρητο και ασφάλεια → Παρακολούθηση</em> για να ενεργοποιήσεις ή να απενεργοποιήσεις την άδεια παρακολούθησης για το L4NE Train.</li>
+          <li><strong>Στις Ρυθμίσεις Android:</strong> Άνοιξε <em>Ρυθμίσεις → Google → Διαφημίσεις</em> (ή <em>Ρυθμίσεις → Απόρρητο → Διαφημίσεις</em>) για επαναφορά ή διαγραφή του Android Advertising ID.</li>
         </ul>
 
-        <h2>5. Νομικές Ιστοσελίδες</h2>
-        <p>Οι παρούσες νομικές ιστοσελίδες δεν τοποθετούν διαφημιστικά cookies ούτε trackers τρίτων. Χρησιμοποιείται μόνο μια τοπική ρύθμιση περιηγητή (<code>localStorage</code>) για την επιλεγμένη γλώσσα (Ελληνικά ή Αγγλικά).</p>
+        <h2>5. Νομικές Ιστοσελίδες &amp; Επικοινωνία</h2>
+        <p>Οι παρούσες νομικές ιστοσελίδες δεν τοποθετούν διαφημιστικά cookies ούτε trackers τρίτων. Χρησιμοποιείται μόνο μια τοπική ρύθμιση περιηγητή (<code>localStorage</code>) για την επιλεγμένη γλώσσα (Ελληνικά ή Αγγλικά). Για ερωτήσεις, επικοινώνησε στο <a href="mailto:l4ne.athletics@gmail.com">l4ne.athletics@gmail.com</a> ή επισκέψου το <a href="https://l4ne.gr" target="_blank" rel="noopener">l4ne.gr</a>.</p>
       </div>
     </article>
   </main>
